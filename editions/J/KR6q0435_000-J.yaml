@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0435/j/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴法璽印禪師語錄
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J28/J28nB221.xml
+    old_id: J28nB221
+hash: sha256:798d425e9df010d8fd9f0b1583dcd9ab368764d9f74a9d9f63ee79332cac7292

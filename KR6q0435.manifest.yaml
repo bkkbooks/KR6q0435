@@ -1,0 +1,584 @@
+canonical_identifier: bkk:krp/KR6q0435/v1
+canonical_location: https://kanripo.org/bkk/KR6q0435/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞嚴法璽印禪師語錄
+  identifiers:
+    alt_id:
+    - J28nB221
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J28/J28nB221.xml
+    old_id: J28nB221
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0435_000.yaml, hash: 'sha256:798d425e9df010d8fd9f0b1583dcd9ab368764d9f74a9d9f63ee79332cac7292'}
+  - {seq: 1, filename: KR6q0435_001.yaml, hash: 'sha256:a80ff07d8fc852101a666e0c1cbf8c1c7a3117dcea2de9a799340eaa9c882b40'}
+  - {seq: 2, filename: KR6q0435_002.yaml, hash: 'sha256:8deec05af9dae624a93457790003012848d96d1c5419c75b83c4a7bcede9d777'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0435_001.markers.yaml, hash: 'sha256:95f415498ad93aa3664a5f5d188d9fab75750780571e961837526118fb66f944'}
+  - {seq: 2, role: markers, filename: assets/KR6q0435_002.markers.yaml, hash: 'sha256:03bcd4f6b4bd56ec5c908c15c60bf4be81116165210ae04406da874e416abb09'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 14279
+  label: 楞嚴法璽印禪師語錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-2
+    span:
+    - body
+    - 9141
+    - 9141
+  label: 偈贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-3
+    span:
+    - body
+    - 9141
+    - 9141
+  label: 與野拙上座偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-4
+    span:
+    - body
+    - 9211
+    - 9211
+  label: 三代像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-5
+    span:
+    - body
+    - 9284
+    - 9284
+  label: 為巨徹藏主誕辰茶話
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-6
+    span:
+    - body
+    - 9402
+    - 9402
+  label: 與巨徹藏主時值四十壽居楞嚴煙脂河畔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-7
+    span:
+    - body
+    - 9447
+    - 9447
+  label: 為擎菴張護法夢贈夫人前途說教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-8
+    span:
+    - body
+    - 9674
+    - 9674
+  label: 阿羅漢像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-9
+    span:
+    - body
+    - 9768
+    - 9768
+  label: 廬山獅峰聲兄和尚像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-10
+    span:
+    - body
+    - 9865
+    - 9865
+  label: 善慧庵白懷老禪宿像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-11
+    span:
+    - body
+    - 9946
+    - 9946
+  label: 自銘上座像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-12
+    span:
+    - body
+    - 10004
+    - 10004
+  label: 葆初鍾居士室人沈氏雙喜圖贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-13
+    span:
+    - body
+    - 10086
+    - 10086
+  label: 徐熙如居士為母顧氏孺人請贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-14
+    span:
+    - body
+    - 10220
+    - 10220
+  label: 為明鑑炤庸禪人字
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-15
+    span:
+    - body
+    - 10284
+    - 10284
+  label: 為曉塵禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-16
+    span:
+    - body
+    - 10317
+    - 10317
+  label: 為天樹禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-17
+    span:
+    - body
+    - 10350
+    - 10350
+  label: 為行廣取號德雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-18
+    span:
+    - body
+    - 10385
+    - 10385
+  label: 與一爾比丘尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-19
+    span:
+    - body
+    - 10419
+    - 10419
+  label: 贈諾巖和尚任三塔龍淵方丈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-20
+    span:
+    - body
+    - 10459
+    - 10459
+  label: 機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-21
+    span:
+    - body
+    - 11611
+    - 11611
+  label: 雜著
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-22
+    span:
+    - body
+    - 11611
+    - 11611
+  label: 禮阿彌陀佛偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-23
+    span:
+    - body
+    - 12262
+    - 12262
+  label: 重修雲谷禪師塔記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-24
+    span:
+    - body
+    - 13311
+    - 13311
+  label: 湖州天然禪院碑記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-25
+    span:
+    - body
+    - 14070
+    - 14070
+  label: 為夢文禪宿封龕眾居士請
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0435_J_001-mulu-26
+    span:
+    - body
+    - 14196
+    - 14196
+  label: 為悟雲禪德舉火
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 2906
+  label: 楞嚴法璽印禪師語錄卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 為少宰肇翁杜護法送　觀音大士入寺祈嗣安座拈香法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-2
+    span:
+    - body
+    - 84
+    - 84
+  label: 示慧生張居士法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-3
+    span:
+    - body
+    - 320
+    - 320
+  label: 示以書史居士法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-4
+    span:
+    - body
+    - 542
+    - 542
+  label: 示星海張居士法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-5
+    span:
+    - body
+    - 735
+    - 735
+  label: 為子儀劉居士持般若金剛經說
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-6
+    span:
+    - body
+    - 872
+    - 872
+  label: 題紫柏憨山二老和尚雙像圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-7
+    span:
+    - body
+    - 982
+    - 982
+  label: 湖州天寧遇之老禪宿一貫圖像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-8
+    span:
+    - body
+    - 1101
+    - 1101
+  label: 湖州以書史居士像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-9
+    span:
+    - body
+    - 1225
+    - 1225
+  label: 題苕溪蘇灣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-10
+    span:
+    - body
+    - 1367
+    - 1367
+  label: 祖安禪師持陳母節君濮氏孺人像請贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-11
+    span:
+    - body
+    - 1501
+    - 1501
+  label: 遊玄墓禮萬峰祖塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-12
+    span:
+    - body
+    - 1565
+    - 1565
+  label: 贈孝豐西翁羅邑侯
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-13
+    span:
+    - body
+    - 1601
+    - 1601
+  label: 題李孝女
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-14
+    span:
+    - body
+    - 1740
+    - 1740
+  label: 辭別駕萊臣余護法歸同安
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-15
+    span:
+    - body
+    - 1810
+    - 1810
+  label: 壽孟翁張護法八秩
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-16
+    span:
+    - body
+    - 1874
+    - 1874
+  label: 戊午臘月十八日退院上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-17
+    span:
+    - body
+    - 2062
+    - 2062
+  label: 與仙仗朱文學
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-18
+    span:
+    - body
+    - 2092
+    - 2092
+  label: 贈晦岳西堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-19
+    span:
+    - body
+    - 2125
+    - 2125
+  label: 孟高張老護法像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-20
+    span:
+    - body
+    - 2185
+    - 2185
+  label: 自贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-21
+    span:
+    - body
+    - 2377
+    - 2377
+  label: 了凡朱居士像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-22
+    span:
+    - body
+    - 2457
+    - 2457
+  label: 君寧卜居士像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-23
+    span:
+    - body
+    - 2547
+    - 2547
+  label: 仁宇顧居士像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-24
+    span:
+    - body
+    - 2607
+    - 2607
+  label: 玉如居士像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-25
+    span:
+    - body
+    - 2663
+    - 2663
+  label: 月上庵一爾尼禪人像敘言
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-26
+    span:
+    - body
+    - 2775
+    - 2775
+  label: 君選張居士欲搆一室以供佛僧但未得其名一日來楞嚴求山僧預名焉山僧遂額曰廣博庵又以偈贈之
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0435_J_002-mulu-27
+    span:
+    - body
+    - 2845
+    - 2845
+  label: 祥甫許居士像贊
+  type: mulu
+  level: 1
+hash: sha256:ce7e82191e0a4ce310b64748f8ace1497be3e2a6881d8dd67f9e019b5f6088d8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
